@@ -1,0 +1,240 @@
+{
+  "login": {
+    "title": "Al-Qaplan Office",
+    "subtitle": "Office Al-Qaplan",
+    "customerTab": "Customer Account",
+    "repTab": "Representative Account",
+    "adminTab": "Admin Account",
+    "loginButton": "Login",
+    "guestMode": "Guest Login",
+    "loginMode": "Login",
+    "registerMode": "New Account",
+    "guestInfo": "Quick and temporary login for instant shopping.",
+    "storeNameLabel": "Store Name",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone Number",
+    "identifierLabel": "Identifier",
+    "identifierPlaceholder": "Store Name or Phone Number",
+    "passwordLabel": "Password",
+    "forgotPassword": "Forgot your password?",
+    "adminCodeLabel": "Admin Code",
+    "maintenanceTitle": "Site Under Maintenance",
+    "maintenanceMessage": "We are currently performing some updates. Please try again later.",
+    "customerLoginDisabled": "Customer Login Disabled",
+    "customerLoginDisabledMessage": "Please try again later.",
+    "forgotPasswordModalTitle": "Password Recovery",
+    "forgotPasswordModalInfo": "Enter the registered store name and phone number to verify.",
+    "forgotPasswordModalVerifyButton": "Verify",
+    "forgotPasswordModalCancelButton": "Cancel",
+    "forgotPasswordModalError": "Information does not match. Please try again.",
+    "resetPasswordModalTitle": "Set a New Password",
+    "resetPasswordModalInfo": "Successfully verified. Enter your new password.",
+    "newPasswordLabel": "New Password",
+    "resetPasswordModalSaveButton": "Save",
+    "passwordResetSuccess": "Password has been updated successfully.",
+    "errorIncorrectAdminCode": "Incorrect admin code",
+    "errorIncorrectRepCredentials": "Incorrect representative name or password",
+    "errorGuestLoginDisabled": "Guest customer login is currently disabled.",
+    "errorPermanentLoginDisabled": "Permanent customer login is currently disabled.",
+    "errorIncorrectLoginCredentials": "Incorrect identifier or password",
+    "errorPhoneRegistered": "This phone number is already registered. Please log in."
+  },
+  "dashboard": {
+    "header": {
+      "title": "Al-Qaplan Office",
+      "shopForCustomer": "Shop for Customer",
+      "cart": "Shopping Cart",
+      "notifications": "Notifications",
+      "orders": "Order Status",
+      "support": "Smart Assistant",
+      "payment": "Submit Payment",
+      "logout": "Logout"
+    },
+    "repBanner": {
+      "shoppingFor": "Shopping for: {{storeName}}",
+      "endSession": "(End Session)",
+      "prompt": "Please select a customer's store to start shopping."
+    },
+    "products": {
+      "searchPlaceholder": "Search for a product by name...",
+      "all": "All",
+      "noResults": "No products match your search.",
+      "priceOnRequest": "Price on Request",
+      "perCarton": "/ Carton",
+      "addToCart": "Add to Cart",
+      "selectUnit": "Unit",
+      "modifyPriceRepPrompt": "Please select a customer's store first"
+    },
+    "cart": {
+      "title": "Shopping Cart",
+      "backToShopping": "Back to Shopping",
+      "empty": "Your shopping cart is empty.",
+      "product": "Product",
+      "quantity": "Quantity",
+      "unitPrice": "Unit Price",
+      "total": "Total",
+      "priceTBD": "To be determined",
+      "specialPrice": "(Special Price)",
+      "notesLabel": "Additional Notes (Optional)",
+      "notesPlaceholder": "Example: Please call before arrival...",
+      "totalAmount": "Total Amount",
+      "sendViaWhatsApp": "Send Order via WhatsApp",
+      "placeOrder": "Complete Purchase"
+    },
+    "orders": {
+      "title": "Invoice History",
+      "empty": "No previous invoices found.",
+      "invoiceNo": "Invoice #{{id}}",
+      "detailsTitle": "Invoice Details:",
+      "productHeader": "Product",
+      "quantityHeader": "Quantity",
+      "unitHeader": "Unit",
+      "totalHeader": "Total"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "empty": "No new notifications."
+    },
+    "support": {
+      "title": "Smart Assistant",
+      "placeholder": "Type your message here...",
+      "saveDraft": "Save",
+      "send": "Send",
+      "sendLocation": "Send Location",
+      "draftSaved": "Draft saved successfully",
+      "locationError": "Your browser does not support geolocation.",
+      "locationSent": "Your location has been sent successfully.",
+      "locationSendFailed": "Failed to get location: {{message}}"
+    },
+    "payment": {
+      "title": "Record a New Payment",
+      "editTitle": "Edit Payment",
+      "storeNameLabel": "Store Name",
+      "amountLabel": "Amount Paid",
+      "notesLabel": "Notes (Optional)",
+      "submitButton": "Record Payment",
+      "updateButton": "Save Changes",
+      "cancelButton": "Cancel",
+      "previousPayments": "Previous Payments",
+      "empty": "No previous payments."
+    },
+    "orderConfirmation": {
+      "title": "Your order has been received successfully!",
+      "message": "Thank you. Your order will be reviewed and you will be notified of the details soon.",
+      "summaryTitle": "Order Summary #{{id}}",
+      "total": "Total Amount",
+      "backToShopping": "Back to Shopping"
+    },
+    "marketInfoModal": {
+      "title": "Start Shopping for a Customer",
+      "message": "Enter the store information to begin.",
+      "storeNameLabel": "Store Name",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone Number",
+      "cancel": "Cancel",
+      "start": "Start Shopping"
+    },
+    "modifyPriceModal": {
+        "title": "Modify Product Price",
+        "message": "Enter the new price for {{productName}} for this customer only.",
+        "newPriceLabel": "New Price per Carton",
+        "originalPrice": "Original Price",
+        "cancel": "Cancel",
+        "save": "Save Price",
+        "priceSetSuccess": "Special price set for {{productName}}"
+    }
+  },
+  "admin": {
+      "sidebar": {
+          "title": "Admin Panel",
+          "dashboard": "Dashboard",
+          "products": "Manage Products",
+          "orders": "Manage Orders",
+          "customers": "Manage Customers",
+          "representatives": "Manage Reps",
+          "payments": "Manage Payments",
+          "conversations": "Conversations",
+          "notifications": "Notifications",
+          "reports": "Reports",
+          "dataManagement": "My Data",
+          "settings": "Settings",
+          "refresh": "Refresh Page",
+          "logout": "Logout"
+      },
+      "settings": {
+          "title": "Settings",
+          "gps": "Location Tracking (GPS) Control",
+          "guestCustomers": "Guest Customers",
+          "permanentCustomers": "Permanent Customers",
+          "representatives": "Representatives",
+          "loginPages": "Login Pages Control",
+          "guestCustomersPage": "Guest Customers Page",
+          "permanentCustomersPage": "Permanent Customers Page",
+          "language": {
+              "title": "Language"
+          },
+          "saveButton": "Save Settings"
+      },
+      "representatives": {
+        "repAddedSuccess": "Representative '{{repName}}' added successfully"
+      }
+  },
+  "productSections": {
+    "OFFERS": "Offers Section",
+    "DRINKS": "Drinks Section",
+    "SWEETS": "Sweets Section",
+    "CORN_CHIPS": "Chips & Corn Section",
+    "TRAVEL": "Travel Section"
+  },
+  "orderStatuses": {
+    "PENDING": "Pending Review",
+    "DELIVERED": "Delivered",
+    "CANCELLED": "Cancelled"
+  },
+  "units": {
+    "carton": "Carton",
+    "half-carton": "Half Carton",
+    "pack": "Pack"
+  },
+  "dnd": {
+    "reorderSuccess": "Product reordered successfully."
+  },
+  "languageSwitcher": {
+      "label": "Select Language"
+  },
+  "toasts": {
+      "itemAdded": "{{name}} added to cart",
+      "orderPlaced": "Your order has been sent successfully!",
+      "shoppingStarted": "Started shopping for: {{name}}",
+      "productAdded": "Product added successfully",
+      "productAddFailed": "Failed to add product",
+      "productUpdated": "Product updated successfully",
+      "productUpdateFailed": "Failed to update product",
+      "productDeleted": "Product deleted",
+      "orderReordered": "Product order updated.",
+      "orderStatusUpdated": "Order status updated",
+      "invoiceUpdated": "Invoice updated",
+      "orderDeleted": "Order deleted",
+      "customerUpdated": "Customer information updated",
+      "customerDeleted": "Customer and their orders deleted",
+      "repUpdated": "Representative information updated",
+      "repDeleted": "Representative deleted",
+      "paymentUpdated": "Payment updated",
+      "paymentDeleted": "Payment deleted",
+      "conversationDeleted": "Conversation deleted",
+      "notificationSent": "Notification sent successfully",
+      "settingsSaved": "Settings saved",
+      "paymentSubmitted": "Payment recorded successfully",
+      "error": {
+          "repNoCustomer": "Please select a customer first",
+          "exportStarted": "Starting export process, this may take a moment...",
+          "exportSuccess": "Data exported successfully!",
+          "exportFailed": "Data export failed.",
+          "importReadFailed": "Failed to read ZIP file.",
+          "importingData": "Importing data...",
+          "importSuccess": "Data imported successfully.",
+          "importProductUpdateFailed": "An error occurred while updating the product list.",
+          "importFailed": "File import failed."
+      }
+  }
+}

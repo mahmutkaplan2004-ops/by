@@ -1,0 +1,240 @@
+{
+  "login": {
+    "title": "Al-Qaplan Ofisi",
+    "subtitle": "Office Al-Qaplan",
+    "customerTab": "Müşteri Hesabı",
+    "repTab": "Temsilci Hesabı",
+    "adminTab": "Yönetici Hesabı",
+    "loginButton": "Giriş Yap",
+    "guestMode": "Misafir Girişi",
+    "loginMode": "Giriş Yap",
+    "registerMode": "Yeni Hesap",
+    "guestInfo": "Anında alışveriş için hızlı ve geçici giriş.",
+    "storeNameLabel": "Mağaza Adı",
+    "addressLabel": "Adres",
+    "phoneLabel": "Telefon Numarası",
+    "identifierLabel": "Tanımlayıcı",
+    "identifierPlaceholder": "Mağaza Adı veya Telefon Numarası",
+    "passwordLabel": "Şifre",
+    "forgotPassword": "Şifrenizi mi unuttunuz?",
+    "adminCodeLabel": "Yönetici Kodu",
+    "maintenanceTitle": "Site Bakımda",
+    "maintenanceMessage": "Şu anda bazı güncellemeler yapıyoruz. Lütfen daha sonra tekrar deneyin.",
+    "customerLoginDisabled": "Müşteri Girişi Devre Dışı",
+    "customerLoginDisabledMessage": "Lütfen daha sonra tekrar deneyin.",
+    "forgotPasswordModalTitle": "Şifre Kurtarma",
+    "forgotPasswordModalInfo": "Doğrulamak için kayıtlı mağaza adını ve telefon numarasını girin.",
+    "forgotPasswordModalVerifyButton": "Doğrula",
+    "forgotPasswordModalCancelButton": "İptal",
+    "forgotPasswordModalError": "Bilgiler eşleşmiyor. Lütfen tekrar deneyin.",
+    "resetPasswordModalTitle": "Yeni Şifre Belirle",
+    "resetPasswordModalInfo": "Başarıyla doğrulandı. Yeni şifrenizi girin.",
+    "newPasswordLabel": "Yeni Şifre",
+    "resetPasswordModalSaveButton": "Kaydet",
+    "passwordResetSuccess": "Şifre başarıyla güncellendi.",
+    "errorIncorrectAdminCode": "Yanlış yönetici kodu",
+    "errorIncorrectRepCredentials": "Yanlış temsilci adı veya şifresi",
+    "errorGuestLoginDisabled": "Misafir müşteri girişi şu anda devre dışı.",
+    "errorPermanentLoginDisabled": "Kalıcı müşteri girişi şu anda devre dışı.",
+    "errorIncorrectLoginCredentials": "Yanlış tanımlayıcı veya şifre",
+    "errorPhoneRegistered": "Bu telefon numarası zaten kayıtlı. Lütfen giriş yapın."
+  },
+  "dashboard": {
+    "header": {
+      "title": "Al-Qaplan Ofisi",
+      "shopForCustomer": "Müşteri İçin Alışveriş Yap",
+      "cart": "Alışveriş Sepeti",
+      "notifications": "Bildirimler",
+      "orders": "Sipariş Durumu",
+      "support": "Akıllı Asistan",
+      "payment": "Ödeme Gönder",
+      "logout": "Çıkış Yap"
+    },
+    "repBanner": {
+      "shoppingFor": "Şunun için alışveriş yapılıyor: {{storeName}}",
+      "endSession": "(Oturumu Sonlandır)",
+      "prompt": "Alışverişe başlamak için lütfen bir müşteri mağazası seçin."
+    },
+    "products": {
+      "searchPlaceholder": "Ürünü adıyla arayın...",
+      "all": "Tümü",
+      "noResults": "Aramanızla eşleşen ürün bulunamadı.",
+      "priceOnRequest": "Fiyat Sorunuz",
+      "perCarton": "/ Koli",
+      "addToCart": "Sepete Ekle",
+      "selectUnit": "Birim",
+      "modifyPriceRepPrompt": "Lütfen önce bir müşteri mağazası seçin"
+    },
+    "cart": {
+      "title": "Alışveriş Sepeti",
+      "backToShopping": "Alışverişe Geri Dön",
+      "empty": "Alışveriş sepetiniz boş.",
+      "product": "Ürün",
+      "quantity": "Miktar",
+      "unitPrice": "Birim Fiyat",
+      "total": "Toplam",
+      "priceTBD": "Daha sonra belirlenecek",
+      "specialPrice": "(Özel Fiyat)",
+      "notesLabel": "Ek Notlar (İsteğe Bağlı)",
+      "notesPlaceholder": "Örnek: Lütfen gelmeden önce arayın...",
+      "totalAmount": "Toplam Tutar",
+      "sendViaWhatsApp": "Siparişi WhatsApp Üzerinden Gönder",
+      "placeOrder": "Satın Almayı Tamamla"
+    },
+    "orders": {
+      "title": "Fatura Geçmişi",
+      "empty": "Önceki fatura bulunamadı.",
+      "invoiceNo": "Fatura #{{id}}",
+      "detailsTitle": "Fatura Detayları:",
+      "productHeader": "Ürün",
+      "quantityHeader": "Miktar",
+      "unitHeader": "Birim",
+      "totalHeader": "Toplam"
+    },
+    "notifications": {
+      "title": "Bildirimler",
+      "empty": "Yeni bildirim yok."
+    },
+    "support": {
+      "title": "Akıllı Asistan",
+      "placeholder": "Mesajınızı buraya yazın...",
+      "saveDraft": "Kaydet",
+      "send": "Gönder",
+      "sendLocation": "Konum Gönder",
+      "draftSaved": "Taslak başarıyla kaydedildi",
+      "locationError": "Tarayıcınız coğrafi konumu desteklemiyor.",
+      "locationSent": "Konumunuz başarıyla gönderildi.",
+      "locationSendFailed": "Konum alınamadı: {{message}}"
+    },
+    "payment": {
+      "title": "Yeni Ödeme Kaydet",
+      "editTitle": "Ödemeyi Düzenle",
+      "storeNameLabel": "Mağaza Adı",
+      "amountLabel": "Ödenen Tutar",
+      "notesLabel": "Notlar (İsteğe Bağlı)",
+      "submitButton": "Ödemeyi Kaydet",
+      "updateButton": "Değişiklikleri Kaydet",
+      "cancelButton": "İptal",
+      "previousPayments": "Önceki Ödemeler",
+      "empty": "Önceki ödeme yok."
+    },
+    "orderConfirmation": {
+      "title": "Siparişiniz başarıyla alındı!",
+      "message": "Teşekkür ederiz. Siparişiniz incelenecek ve detaylar yakında size bildirilecektir.",
+      "summaryTitle": "Sipariş Özeti #{{id}}",
+      "total": "Toplam Tutar",
+      "backToShopping": "Alışverişe Geri Dön"
+    },
+    "marketInfoModal": {
+      "title": "Bir Müşteri İçin Alışverişe Başla",
+      "message": "Başlamak için mağaza bilgilerini girin.",
+      "storeNameLabel": "Mağaza Adı",
+      "addressLabel": "Adres",
+      "phoneLabel": "Telefon Numarası",
+      "cancel": "İptal",
+      "start": "Alışverişe Başla"
+    },
+    "modifyPriceModal": {
+        "title": "Ürün Fiyatını Değiştir",
+        "message": "Sadece bu müşteri için {{productName}} için yeni fiyatı girin.",
+        "newPriceLabel": "Koli Başına Yeni Fiyat",
+        "originalPrice": "Orijinal Fiyat",
+        "cancel": "İptal",
+        "save": "Fiyatı Kaydet",
+        "priceSetSuccess": "{{productName}} için özel fiyat belirlendi"
+    }
+  },
+  "admin": {
+      "sidebar": {
+          "title": "Yönetici Paneli",
+          "dashboard": "Gösterge Paneli",
+          "products": "Ürünleri Yönet",
+          "orders": "Siparişleri Yönet",
+          "customers": "Müşterileri Yönet",
+          "representatives": "Temsilcileri Yönet",
+          "payments": "Ödemeleri Yönet",
+          "conversations": "Görüşmeler",
+          "notifications": "Bildirimler",
+          "reports": "Raporlar",
+          "dataManagement": "Verilerim",
+          "settings": "Ayarlar",
+          "refresh": "Sayfayı Yenile",
+          "logout": "Çıkış Yap"
+      },
+      "settings": {
+          "title": "Ayarlar",
+          "gps": "Konum Takibi (GPS) Kontrolü",
+          "guestCustomers": "Misafir Müşteriler",
+          "permanentCustomers": "Kalıcı Müşteriler",
+          "representatives": "Temsilciler",
+          "loginPages": "Giriş Sayfaları Kontrolü",
+          "guestCustomersPage": "Misafir Müşteriler Sayfası",
+          "permanentCustomersPage": "Kalıcı Müşteriler Sayfası",
+          "language": {
+              "title": "Dil"
+          },
+          "saveButton": "Ayarları Kaydet"
+      },
+      "representatives": {
+        "repAddedSuccess": "Temsilci '{{repName}}' başarıyla eklendi"
+      }
+  },
+  "productSections": {
+    "OFFERS": "Teklifler Bölümü",
+    "DRINKS": "İçecekler Bölümü",
+    "SWEETS": "Tatlılar Bölümü",
+    "CORN_CHIPS": "Cips ve Mısır Bölümü",
+    "TRAVEL": "Seyahat Bölümü"
+  },
+  "orderStatuses": {
+    "PENDING": "İncelemede",
+    "DELIVERED": "Teslim Edildi",
+    "CANCELLED": "İptal Edildi"
+  },
+  "units": {
+    "carton": "Koli",
+    "half-carton": "Yarım Koli",
+    "pack": "Paket"
+  },
+  "dnd": {
+    "reorderSuccess": "Ürün başarıyla yeniden sıralandı."
+  },
+  "languageSwitcher": {
+      "label": "Dil Seçin"
+  },
+  "toasts": {
+      "itemAdded": "{{name}} sepete eklendi",
+      "orderPlaced": "Siparişiniz başarıyla gönderildi!",
+      "shoppingStarted": "Şunun için alışveriş başlatıldı: {{name}}",
+      "productAdded": "Ürün başarıyla eklendi",
+      "productAddFailed": "Ürün eklenemedi",
+      "productUpdated": "Ürün başarıyla güncellendi",
+      "productUpdateFailed": "Ürün güncellenemedi",
+      "productDeleted": "Ürün silindi",
+      "orderReordered": "Ürün sırası güncellendi.",
+      "orderStatusUpdated": "Sipariş durumu güncellendi",
+      "invoiceUpdated": "Fatura güncellendi",
+      "orderDeleted": "Sipariş silindi",
+      "customerUpdated": "Müşteri bilgileri güncellendi",
+      "customerDeleted": "Müşteri ve siparişleri silindi",
+      "repUpdated": "Temsilci bilgileri güncellendi",
+      "repDeleted": "Temsilci silindi",
+      "paymentUpdated": "Ödeme güncellendi",
+      "paymentDeleted": "Ödeme silindi",
+      "conversationDeleted": "Görüşme silindi",
+      "notificationSent": "Bildirim başarıyla gönderildi",
+      "settingsSaved": "Ayarlar kaydedildi",
+      "paymentSubmitted": "Ödeme başarıyla kaydedildi",
+      "error": {
+          "repNoCustomer": "Lütfen önce bir müşteri seçin",
+          "exportStarted": "Dışa aktarma işlemi başlıyor, bu biraz zaman alabilir...",
+          "exportSuccess": "Veriler başarıyla dışa aktarıldı!",
+          "exportFailed": "Veri dışa aktarma başarısız oldu.",
+          "importReadFailed": "ZIP dosyası okunamadı.",
+          "importingData": "Veriler içe aktarılıyor...",
+          "importSuccess": "Veriler başarıyla içe aktarıldı.",
+          "importProductUpdateFailed": "Ürün listesi güncellenirken bir hata oluştu.",
+          "importFailed": "Dosya içe aktarma başarısız oldu."
+      }
+  }
+}

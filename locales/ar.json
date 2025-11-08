@@ -1,0 +1,242 @@
+{
+  "login": {
+    "title": "مكتب القبلان",
+    "subtitle": "Office Al-Qaplan",
+    "customerTab": "حساب الزبون",
+    "repTab": "حساب المندوب",
+    "adminTab": "حساب المشرف",
+    "loginButton": "تسجيل الدخول",
+    "guestMode": "تسجيل سريع",
+    "loginMode": "تسجيل دخول",
+    "registerMode": "حساب جديد",
+    "guestInfo": "تسجيل سريع ومؤقت للتسوق الفوري.",
+    "storeNameLabel": "اسم الماركت",
+    "addressLabel": "العنوان",
+    "phoneLabel": "رقم الهاتف",
+    "identifierLabel": "بيان التعريف",
+    "identifierPlaceholder": "اسم الماركت أو رقم الهاتف",
+    "passwordLabel": "الرمز السري",
+    "forgotPassword": "هل نسيت كلمة المرور؟",
+    "adminCodeLabel": "رمز المشرف",
+    "maintenanceTitle": "الموقع تحت الصيانة",
+    "maintenanceMessage": "توجد صيانة من قبل المشرف يرجى التواصل مع المشرف.",
+    "customerLoginDisabled": "تسجيل دخول الزبائن معطل",
+    "customerLoginDisabledMessage": "يرجى المحاولة لاحقاً.",
+    "forgotPasswordModalTitle": "استعادة كلمة المرور",
+    "forgotPasswordModalInfo": "أدخل اسم الماركت ورقم الهاتف المسجل للتحقق.",
+    "forgotPasswordModalVerifyButton": "تحقق",
+    "forgotPasswordModalCancelButton": "إلغاء",
+    "forgotPasswordModalError": "المعلومات غير مطابقة. يرجى المحاولة مرة أخرى.",
+    "resetPasswordModalTitle": "تعيين كلمة مرور جديدة",
+    "resetPasswordModalInfo": "تم التحقق بنجاح. أدخل كلمة المرور الجديدة.",
+    "newPasswordLabel": "كلمة المرور الجديدة",
+    "resetPasswordModalSaveButton": "حفظ",
+    "passwordResetSuccess": "تم تحديث كلمة المرور بنجاح.",
+    "errorIncorrectAdminCode": "رمز المشرف غير صحيح",
+    "errorIncorrectRepCredentials": "اسم المندوب أو الرمز السري غير صحيح",
+    "errorGuestLoginDisabled": "تسجيل الدخول للزبائن السريعين معطل حالياً.",
+    "errorPermanentLoginDisabled": "تسجيل الدخول للزبائن الثابتين معطل حالياً.",
+    "errorIncorrectLoginCredentials": "بيان التعريف أو الرمز السري غير صحيح",
+    "errorPhoneRegistered": "رقم الهاتف مسجل بالفعل. الرجاء تسجيل الدخول.",
+    "errorAccountInactive": "هذا الحساب معطل. يرجى التواصل مع الإدارة."
+  },
+  "dashboard": {
+    "header": {
+      "title": "مكتب القبلان",
+      "shopForCustomer": "تسوق لزبون",
+      "cart": "سلة التسوق",
+      "notifications": "الإشعارات",
+      "orders": "حالة الطلبات",
+      "support": "المساعد الذكي",
+      "payment": "زر تسديد",
+      "logout": "تسجيل الخروج"
+    },
+    "repBanner": {
+      "shoppingFor": "التسوق لـ: {{storeName}}",
+      "endSession": "(إنهاء الجلسة)",
+      "prompt": "الرجاء تحديد ماركت الزبون لبدء التسوق."
+    },
+    "products": {
+      "searchPlaceholder": "ابحث عن منتج بالاسم...",
+      "all": "الكل",
+      "noResults": "لا توجد منتجات تطابق بحثك.",
+      "priceOnRequest": "السعر عند الطلب",
+      "perCarton": "/ للكرتون",
+      "addToCart": "إضافة للسلة",
+      "selectUnit": "الوحدة",
+      "modifyPriceRepPrompt": "الرجاء تحديد ماركت للزبون أولاً"
+    },
+    "cart": {
+      "title": "سلة التسوق",
+      "backToShopping": "العودة إلى التسوق",
+      "empty": "سلة التسوق فارغة.",
+      "product": "المنتج",
+      "quantity": "الكمية",
+      "unitPrice": "سعر المفرد",
+      "total": "الإجمالي",
+      "priceTBD": "يحدد لاحقاً",
+      "specialPrice": "(سعر خاص)",
+      "notesLabel": "ملاحظات إضافية (اختياري)",
+      "notesPlaceholder": "مثال: يرجى الاتصال قبل الوصول...",
+      "totalAmount": "المجموع الكلي",
+      "sendViaWhatsApp": "إرسال الطلب عبر واتساب",
+      "placeOrder": "إتمام عملية الشراء"
+    },
+    "orders": {
+      "title": "سجل الفواتير",
+      "empty": "لا توجد فواتير سابقة.",
+      "invoiceNo": "فاتورة #{{id}}",
+      "detailsTitle": "تفاصيل الفاتورة:",
+      "productHeader": "المنتج",
+      "quantityHeader": "الكمية",
+      "unitHeader": "الوحدة",
+      "totalHeader": "الإجمالي"
+    },
+    "notifications": {
+      "title": "الإشعارات",
+      "empty": "لا توجد إشعارات جديدة."
+    },
+    "support": {
+      "title": "المساعد الذكي",
+      "placeholder": "اكتب رسالتك هنا...",
+      "saveDraft": "حفظ",
+      "send": "إرسال",
+      "sendLocation": "إرسال الموقع",
+      "draftSaved": "تم حفظ المسودة بنجاح",
+      "locationError": "متصفحك لا يدعم تحديد الموقع.",
+      "locationSent": "تم إرسال موقعك بنجاح.",
+      "locationSendFailed": "فشل في الحصول على الموقع: {{message}}"
+    },
+    "payment": {
+      "title": "تسجيل دفعة جديدة",
+      "editTitle": "تعديل التسديد",
+      "storeNameLabel": "اسم الماركت",
+      "amountLabel": "المبلغ المسدد",
+      "notesLabel": "ملاحظات (اختياري)",
+      "submitButton": "تسجيل الدفعة",
+      "updateButton": "حفظ التعديلات",
+      "cancelButton": "إلغاء",
+      "previousPayments": "التسديدات السابقة",
+      "empty": "لا توجد تسديدات سابقة."
+    },
+    "orderConfirmation": {
+      "title": "تم استلام طلبك بنجاح!",
+      "message": "شكراً لك. سيتم مراجعة طلبك وإعلامك بالتفاصيل قريباً.",
+      "summaryTitle": "ملخص الطلب #{{id}}",
+      "total": "المجموع الكلي",
+      "backToShopping": "العودة للتسوق"
+    },
+    "marketInfoModal": {
+      "title": "بدء التسوق لزبون",
+      "message": "أدخل معلومات الماركت للبدء.",
+      "storeNameLabel": "اسم الماركت",
+      "addressLabel": "العنوان",
+      "phoneLabel": "رقم الهاتف",
+      "cancel": "إلغاء",
+      "start": "ابدأ التسوق"
+    },
+    "modifyPriceModal": {
+        "title": "تعديل سعر المنتج",
+        "message": "أدخل السعر الجديد لـ {{productName}} لهذا الزبون فقط.",
+        "newPriceLabel": "السعر الجديد للكرتون",
+        "originalPrice": "السعر الأصلي",
+        "cancel": "إلغاء",
+        "save": "حفظ السعر",
+        "priceSetSuccess": "تم تحديد سعر خاص لـ {{productName}}"
+    }
+  },
+  "admin": {
+      "sidebar": {
+          "title": "لوحة الإدارة",
+          "dashboard": "الرئيسية",
+          "products": "إدارة المنتجات",
+          "orders": "إدارة الطلبات",
+          "customers": "إدارة الزبائن",
+          "representatives": "إدارة المناديب",
+          "payments": "إدارة التسديدات",
+          "conversations": "المحادثات",
+          "notifications": "الإشعارات",
+          "reports": "التقارير",
+          "dataManagement": "إدارة البيانات",
+          "settings": "الإعدادات",
+          "refresh": "تحديث الصفحة",
+          "logout": "تسجيل الخروج"
+      },
+      "settings": {
+          "title": "الإعدادات",
+          "gps": "التحكم في تتبع الموقع (GPS)",
+          "guestCustomers": "الزبائن السريعين",
+          "permanentCustomers": "الزبائن الثابتين",
+          "representatives": "المناديب",
+          "loginPages": "التحكم بصفحات الدخول",
+          "guestCustomersPage": "صفحة الزبائن السريعين",
+          "permanentCustomersPage": "صفحة الزبائن الثابتين",
+          "representativesPage": "صفحة المندوبين",
+          "language": {
+              "title": "اللغة"
+          },
+          "saveButton": "حفظ الإعدادات"
+      },
+      "representatives": {
+        "repAddedSuccess": "تمت إضافة المندوب '{{repName}}' بنجاح"
+      }
+  },
+  "productSections": {
+    "OFFERS": "قسم العروضات",
+    "DRINKS": "قسم المشروبات",
+    "SWEETS": "قسم الحلويات",
+    "CORN_CHIPS": "قسم الجبس والذرة",
+    "TRAVEL": "قسم السفريات"
+  },
+  "orderStatuses": {
+    "PENDING": "قيد المراجعة",
+    "DELIVERED": "تم التوصيل",
+    "CANCELLED": "ملغي"
+  },
+  "units": {
+    "carton": "كرتون",
+    "half-carton": "نصف كرتون",
+    "pack": "باكيت"
+  },
+  "dnd": {
+    "reorderSuccess": "تم الترتيب بنجاح"
+  },
+  "languageSwitcher": {
+      "label": "اختر اللغة"
+  },
+  "toasts": {
+      "itemAdded": "تمت إضافة {{name}} إلى السلة",
+      "orderPlaced": "تم إرسال طلبك بنجاح!",
+      "shoppingStarted": "بدء التسوق لـ: {{name}}",
+      "productAdded": "تمت إضافة المنتج بنجاح",
+      "productAddFailed": "فشل إضافة المنتج",
+      "productUpdated": "تم تحديث المنتج بنجاح",
+      "productUpdateFailed": "فشل تحديث المنتج",
+      "productDeleted": "تم حذف المنتج",
+      "orderReordered": "تم تحديث ترتيب المنتج.",
+      "orderStatusUpdated": "تم تحديث حالة الطلب",
+      "invoiceUpdated": "تم تحديث الفاتورة",
+      "orderDeleted": "تم حذف الطلب",
+      "customerUpdated": "تم تحديث بيانات الزبون",
+      "customerDeleted": "تم حذف الزبون وطلباته",
+      "repUpdated": "تم تحديث بيانات المندوب",
+      "repDeleted": "تم حذف المندوب",
+      "paymentUpdated": "تم تحديث التسديد",
+      "paymentDeleted": "تم حذف التسديد",
+      "conversationDeleted": "تم حذف المحادثة",
+      "notificationSent": "تم إرسال الإشعار بنجاح",
+      "settingsSaved": "تم حفظ الإعدادات",
+      "paymentSubmitted": "تم تسجيل الدفعة بنجاح",
+      "error": {
+          "repNoCustomer": "الرجاء تحديد زبون أولاً",
+          "exportStarted": "بدء عملية التصدير، قد يستغرق الأمر بعض الوقت...",
+          "exportSuccess": "تم تصدير البيانات بنجاح!",
+          "exportFailed": "فشل تصدير البيانات.",
+          "importReadFailed": "فشل قراءة ملف ZIP.",
+          "importingData": "جاري استيراد البيانات...",
+          "importSuccess": "تم استيراد البيانات بنجاح.",
+          "importProductUpdateFailed": "حدث خطأ أثناء تحديث قائمة المنتجات.",
+          "importFailed": "فشل استيراد الملف."
+      }
+  }
+}

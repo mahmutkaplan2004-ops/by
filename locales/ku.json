@@ -1,0 +1,240 @@
+{
+  "login": {
+    "title": "Nivîsgeha Al-Qaplan",
+    "subtitle": "Office Al-Qaplan",
+    "customerTab": "Hesabê Mişterî",
+    "repTab": "Hesabê Nûner",
+    "adminTab": "Hesabê Rêveber",
+    "loginButton": "Têkeve",
+    "guestMode": "Têketina Mêvan",
+    "loginMode": "Têkeve",
+    "registerMode": "Hesabê Nû",
+    "guestInfo": "Têketina bilez û demkî ji bo kirîna tavilê.",
+    "storeNameLabel": "Navê Firoşgehê",
+    "addressLabel": "Navnîşan",
+    "phoneLabel": "Hejmara Têlefonê",
+    "identifierLabel": "Nasname",
+    "identifierPlaceholder": "Navê Firoşgehê an Hejmara Têlefonê",
+    "passwordLabel": "Şîfre",
+    "forgotPassword": "We şîfreya xwe ji bîr kiriye?",
+    "adminCodeLabel": "Koda Rêveber",
+    "maintenanceTitle": "Malper Di bin Çêkirinê de ye",
+    "maintenanceMessage": "Em niha hin nûvekirinan dikin. Ji kerema xwe paşê dîsa biceribînin.",
+    "customerLoginDisabled": "Têketina Mişterî Neçalak e",
+    "customerLoginDisabledMessage": "Ji kerema xwe paşê dîsa biceribînin.",
+    "forgotPasswordModalTitle": "Vejandina Şîfreyê",
+    "forgotPasswordModalInfo": "Ji bo verastkirinê navê firoşgeha tomarkirî û hejmara têlefonê binivîse.",
+    "forgotPasswordModalVerifyButton": "Verast bike",
+    "forgotPasswordModalCancelButton": "Betal bike",
+    "forgotPasswordModalError": "Agahdarî li hev nayên. Ji kerema xwe dîsa biceribînin.",
+    "resetPasswordModalTitle": "Şîfreyek Nû Saz Bikin",
+    "resetPasswordModalInfo": "Bi serkeftî hate verastkirin. Şîfreya xwe ya nû binivîse.",
+    "newPasswordLabel": "Şîfreya Nû",
+    "resetPasswordModalSaveButton": "Tomar bike",
+    "passwordResetSuccess": "Şîfre bi serkeftî hate nûvekirin.",
+    "errorIncorrectAdminCode": "Koda rêveberê çewt",
+    "errorIncorrectRepCredentials": "Navê nûner an şîfreya çewt",
+    "errorGuestLoginDisabled": "Têketina mişteriyê mêvan niha neçalak e.",
+    "errorPermanentLoginDisabled": "Têketina mişteriyê daîmî niha neçalak e.",
+    "errorIncorrectLoginCredentials": "Nasname an şîfreya çewt",
+    "errorPhoneRegistered": "Ev hejmara têlefonê jixwe tomarkirî ye. Ji kerema xwe têkevin."
+  },
+  "dashboard": {
+    "header": {
+      "title": "Nivîsgeha Al-Qaplan",
+      "shopForCustomer": "Ji bo Mişterî Bikirin",
+      "cart": "Selika Kirînê",
+      "notifications": "Agahdarî",
+      "orders": "Rewşa Siparişê",
+      "support": "Alîkarê Zîrek",
+      "payment": "Tezmînatê bişînin",
+      "logout": "Derketina Derve"
+    },
+    "repBanner": {
+      "shoppingFor": "Kirîn ji bo: {{storeName}}",
+      "endSession": "(Danişînê Biqedîne)",
+      "prompt": "Ji kerema xwe firoşgehek xerîdar hilbijêrin da ku dest bi kirînê bikin."
+    },
+    "products": {
+      "searchPlaceholder": "Li hilberek bi navê xwe bigerin...",
+      "all": "Hemî",
+      "noResults": "Tu hilber bi lêgerîna we re li hev nakin.",
+      "priceOnRequest": "Buhayê Li ser Daxwazê",
+      "perCarton": "/ Karton",
+      "addToCart": "Têxe Selikê",
+      "selectUnit": "Yekbûn",
+      "modifyPriceRepPrompt": "Ji kerema xwe pêşî firoşgehek xerîdar hilbijêrin"
+    },
+    "cart": {
+      "title": "Selika Kirînê",
+      "backToShopping": "Vegere Kirînê",
+      "empty": "Selika weya kirînê vala ye.",
+      "product": "Mal",
+      "quantity": "Jimarî",
+      "unitPrice": "Buhayê Yekeyê",
+      "total": "Giştî",
+      "priceTBD": "Paşê were diyarkirin",
+      "specialPrice": "(Bihayê Taybet)",
+      "notesLabel": "Nîşeyên Zêde (Bijarî)",
+      "notesPlaceholder": "Mînak: Ji kerema xwe berî hatinê telefon bikin...",
+      "totalAmount": "Mîqdara Tevahî",
+      "sendViaWhatsApp": "Siparişê bi WhatsAppê bişînin",
+      "placeOrder": "Kirînê Biqedînin"
+    },
+    "orders": {
+      "title": "Dîroka Fatûreyê",
+      "empty": "Fatûreyên berê nehatin dîtin.",
+      "invoiceNo": "Fatûre #{{id}}",
+      "detailsTitle": "Hûrguliyên Fatûreyê:",
+      "productHeader": "Mal",
+      "quantityHeader": "Jimarî",
+      "unitHeader": "Yekbûn",
+      "totalHeader": "Giştî"
+    },
+    "notifications": {
+      "title": "Agahdarî",
+      "empty": "Agahdariyên nû tune."
+    },
+    "support": {
+      "title": "Alîkarê Zîrek",
+      "placeholder": "Peyama xwe li vir binivîse...",
+      "saveDraft": "Tomar bike",
+      "send": "Bişînin",
+      "sendLocation": "Cihê bişînin",
+      "draftSaved": "Pêşnivîs bi serkeftî hate tomarkirin",
+      "locationError": "Geroka we erdnîgariyê piştgirî nake.",
+      "locationSent": "Cihê we bi serkeftî hate şandin.",
+      "locationSendFailed": "Cih nehat girtin: {{message}}"
+    },
+    "payment": {
+      "title": "Tezmînatek Nû tomar bikin",
+      "editTitle": "Tezmînatê Biguherîne",
+      "storeNameLabel": "Navê Firoşgehê",
+      "amountLabel": "Mîqdara Tezmînatê",
+      "notesLabel": "Nîşe (Bijarî)",
+      "submitButton": "Tezmînatê tomar bike",
+      "updateButton": "Guhertinan Tomar Bike",
+      "cancelButton": "Betal bike",
+      "previousPayments": "Tezmînatên Berê",
+      "empty": "Tezmînatên berê tune."
+    },
+    "orderConfirmation": {
+      "title": "Siparîşa we bi serkeftî hate wergirtin!",
+      "message": "Spas dikim. Siparîşa we dê were vekolandin û hûn ê di demek nêzîk de ji hûrguliyan agahdar bibin.",
+      "summaryTitle": "Kurteya Siparîşê #{{id}}",
+      "total": "Mîqdara Tevahî",
+      "backToShopping": "Vegere Kirînê"
+    },
+    "marketInfoModal": {
+      "title": "Ji bo Mişteriyek Kirînê Dest pê bikin",
+      "message": "Ji bo destpêkirinê agahdariya firoşgehê binivîse.",
+      "storeNameLabel": "Navê Firoşgehê",
+      "addressLabel": "Navnîşan",
+      "phoneLabel": "Hejmara Têlefonê",
+      "cancel": "Betal bike",
+      "start": "Dest bi Kirînê Bikin"
+    },
+    "modifyPriceModal": {
+        "title": "Buhayê Hilberê Biguherîne",
+        "message": "Tenê ji bo vî xerîdar ji bo {{productName}} bihayê nû têkevin.",
+        "newPriceLabel": "Bihayê Nû her Karton",
+        "originalPrice": "Bihayê Orjînal",
+        "cancel": "Betal bike",
+        "save": "Bihayê Tomar bike",
+        "priceSetSuccess": "Bihayê taybet ji bo {{productName}} hate danîn"
+    }
+  },
+  "admin": {
+      "sidebar": {
+          "title": "Panela Rêveberiyê",
+          "dashboard": "Dashboard",
+          "products": "Hilberan Birêve bibin",
+          "orders": "Siparişan Birêve bibin",
+          "customers": "Mişteriyan Birêve bibin",
+          "representatives": "Nûneran Birêve bibin",
+          "payments": "Tezmînatan Birêve bibin",
+          "conversations": "Axaftin",
+          "notifications": "Agahdarî",
+          "reports": "Rapor",
+          "dataManagement": "Daneyên Min",
+          "settings": "Mîhengan",
+          "refresh": "Rûpelê Nûve bike",
+          "logout": "Derketina Derve"
+      },
+      "settings": {
+          "title": "Mîhengan",
+          "gps": "Kontrola Şopandina Cihê (GPS).",
+          "guestCustomers": "Mişteriyên Mêvan",
+          "permanentCustomers": "Mişteriyên Daîmî",
+          "representatives": "Nûner",
+          "loginPages": "Kontrola Rûpelên Têketinê",
+          "guestCustomersPage": "Rûpela Mişteriyên Mêvan",
+          "permanentCustomersPage": "Rûpela Mişteriyên Daîmî",
+          "language": {
+              "title": "Ziman"
+          },
+          "saveButton": "Mîhengan tomar bike"
+      },
+      "representatives": {
+        "repAddedSuccess": "Nûner '{{repName}}' bi serkeftî hate zêdekirin"
+      }
+  },
+  "productSections": {
+    "OFFERS": "Beşa Pêşniyaran",
+    "DRINKS": "Beşa Vexwarinan",
+    "SWEETS": "Beşa Şîrîniyan",
+    "CORN_CHIPS": "Beşa Çîps û Genim",
+    "TRAVEL": "Beşa Rêwîtiyê"
+  },
+  "orderStatuses": {
+    "PENDING": "Li benda Nirxandinê",
+    "DELIVERED": "Radest kirin",
+    "CANCELLED": "Betal kirin"
+  },
+  "units": {
+    "carton": "Karton",
+    "half-carton": "Nîv Karton",
+    "pack": "Pakêt"
+  },
+  "dnd": {
+    "reorderSuccess": "Hilber bi serkeftî ji nû ve hate rêz kirin."
+  },
+  "languageSwitcher": {
+      "label": "Ziman hilbijêre"
+  },
+  "toasts": {
+      "itemAdded": "{{name}} li selikê zêde kir",
+      "orderPlaced": "Siparîşa we bi serkeftî hate şandin!",
+      "shoppingStarted": "Kirîn ji bo: {{name}} dest pê kir",
+      "productAdded": "Hilber bi serkeftî hate zêdekirin",
+      "productAddFailed": "Zêdekirina hilberê bi ser neket",
+      "productUpdated": "Hilber bi serkeftî hate nûvekirin",
+      "productUpdateFailed": "Nûvekirina hilberê bi ser neket",
+      "productDeleted": "Hilber jêbirin",
+      "orderReordered": "Rêzkirina hilberê hate nûvekirin.",
+      "orderStatusUpdated": "Rewşa siparişê hate nûvekirin",
+      "invoiceUpdated": "Fatûre hate nûvekirin",
+      "orderDeleted": "Siparîş jêbirin",
+      "customerUpdated": "Agahdariya xerîdar hate nûvekirin",
+      "customerDeleted": "Mişterî û siparişên wan jêbirin",
+      "repUpdated": "Agahdariya nûner hate nûvekirin",
+      "repDeleted": "Nûner jêbirin",
+      "paymentUpdated": "Tezmînat hate nûvekirin",
+      "paymentDeleted": "Tezmînat jêbirin",
+      "conversationDeleted": "Axaftin jêbirin",
+      "notificationSent": "Agahdarî bi serkeftî hate şandin",
+      "settingsSaved": "Mîhengan tomar kirin",
+      "paymentSubmitted": "Tezmînat bi serkeftî hate tomarkirin",
+      "error": {
+          "repNoCustomer": "Ji kerema xwe pêşî xerîdarek hilbijêrin",
+          "exportStarted": "Pêvajoya hinardekirinê dest pê dike, ev dibe ku demek bigire...",
+          "exportSuccess": "Daneyên bi serkeftî hatin hinardekirin!",
+          "exportFailed": "Hinardekirina daneyê bi ser neket.",
+          "importReadFailed": "Pela ZIP'ê nexwend.",
+          "importingData": "Daneyên têne îtxalkirin...",
+          "importSuccess": "Daneyên bi serkeftî hatin îtxalkirin.",
+          "importProductUpdateFailed": "Dema nûvekirina navnîşa hilberê de çewtî çêbû.",
+          "importFailed": "Îtxalkirina pelê bi ser neket."
+      }
+  }
+}
